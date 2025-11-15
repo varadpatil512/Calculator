@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="stylesheet" href="style.css">
+  <title>Calculator</title>
+</head>
+<body>
+  <div class="calculator">
+    <div class="resultTab">
+      <p class="varad">f </p>
+    </div>
+    <div class="row1">
+      <button class="clear"><img src="clear.jpeg" class="clearimg"></button>
+      <button class="AC">AC</button>
+      <button class="%">%</butto>
+      <button class="divide"> &#247; </button>
+    </div>
+    <div class="row2">
+      <button onclick="exp+='7';
+      document.querySelector('.varad').innerText=exp;">7</button>
+      <button onclick="exp+='8';
+      document.querySelector('.varad').innerText=exp;">8</button>
+      <button onclick="exp+='9';
+      document.querySelector('.varad').innerText=exp;">9</button>
+      <button class="multiply" onclick="exp+='*';
+      document.querySelector('.varad').innerText=exp;">&#215;</button>
+    </div>
+    <div class="row3">
+      <button onclick="exp+='4';
+      document.querySelector('.varad').innerText=exp;">4</button>
+      <button onclick="exp+='5';
+      document.querySelector('.varad').innerText=exp;
+      ">5</button>
+      <button onclick="exp+='6';
+      document.querySelector('.varad').innerText=exp;">6</button>
+      <button class="sub" onclick="exp+='-';
+      document.querySelector('.varad').innerText=exp;"> - </button>
+    </div>
+    <div class="row4">
+      <button onclick="exp+='1';
+      document.querySelector('.varad').innerText=exp;">1</button>
+      <button onclick="exp+='2';
+      document.querySelector('.varad').innerText=exp">2</button>
+      <button onclick="exp+='3';
+      document.querySelector('.varad').innerText=exp;">3</button>
+      <button class="add" onclick="exp+='+';
+      document.querySelector('.varad').innerText=exp">+</button>
+    </div>
+    <div class="row5">
+      <button>+/-</button>
+      <button onclick="exp+='0';
+      document.querySelector('.varad').innerText=exp;">0</button>
+      <button onclick="exp+='.';
+      document.querySelector('.varad').innerText=exp;">.</button>
+      <button class="equal_to" onclick="result=eval(exp);
+      document.querySelector('.varad').innerText=result;
+      ">=</button>
+  </div>
+
+  <script>
+
+    let exp="";
+    let result=0;
+    document.querySelector(".varad").innerText=exp;
+    document.querySelector(".varad").innerText=result;
+  </script>
+</body>
+</html>
